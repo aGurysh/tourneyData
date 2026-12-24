@@ -18,7 +18,7 @@ services:
       - key: MIGRATION_DATABASE_URL
         sync: false # internal connection using the existing schema owner
       - key: DEPLOYMENT_ACCESS
-        value: private
+        value: public
       - key: PREVIEW_USERNAME
         sync: false
       - key: PREVIEW_PASSWORD
